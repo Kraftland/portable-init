@@ -588,6 +588,7 @@ pub fn compile_syscall_list(
 		syscall_by_names.signal,
 		syscall_by_names.timer,
 		syscall_by_names.sandbox,
+		syscall_by_names.setuid,
 		syscall_by_names.other,
 	];
 	let denied_syscall_group: Vec<Vec<String>> = vec![
@@ -598,7 +599,6 @@ pub fn compile_syscall_list(
 		syscall_by_names.raw_io,
 		syscall_by_names.reboot,
 		syscall_by_names.swap,
-		syscall_by_names.setuid,
 		syscall_by_names.keyring,
 	];
 	let debug_syscall_group: Vec<Vec<String>> = vec![
