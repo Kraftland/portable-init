@@ -9,7 +9,7 @@ mod process_env;
 mod inhibit;
 mod cleaner;
 
-#[tokio::main]
+#[tokio::main(flavor = "multi_thread", worker_threads = 2)]
 async fn main() -> std::process::ExitCode {
 	let cancel_token = tokio_util::sync::CancellationToken::new();
 
