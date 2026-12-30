@@ -595,7 +595,6 @@ pub fn compile_syscall_list(
 		syscall_by_names.clock,
 		syscall_by_names.module,
 		syscall_by_names.obsolete,
-		syscall_by_names.chown,
 		syscall_by_names.raw_io,
 		syscall_by_names.reboot,
 		syscall_by_names.swap,
@@ -606,6 +605,7 @@ pub fn compile_syscall_list(
 	];
 	let lockdown_syscall_group: Vec<Vec<String>> = vec![
 		syscall_by_names.mount,
+		syscall_by_names.chown,
 		syscall_by_names.process_notify,
 		vec![
 			"kcmp".into(),
